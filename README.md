@@ -20,7 +20,8 @@
 
 [UTB Informatics](https://github.com/Walaa2S/UTB-Informatics) · University Experience Platform  
 [TECHTRAP](https://github.com/Walaa2S/TECHTRAP-PLATFORM) · AI & Computer Vision  
-[Baseera](https://github.com/Walaa2S/Baseera-) · Data & AI Analytics
+[Baseera](https://github.com/Walaa2S/Baseera-) · Data & AI Analytics  
+[عمشة](https://github.com/Walaa2S/amsha-family-assistant) · AI Family Assistant on Telegram
 
 <br>
 
